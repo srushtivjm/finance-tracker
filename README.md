@@ -121,7 +121,8 @@ Get transaction sort By date
 Delete Transaction
 <img width="910" height="487" alt="DELETE_transactions_id" src="https://github.com/user-attachments/assets/f96209e7-c269-45aa-85bf-8dfdeae44c24" />
 
-
+Post Negetive input
+<img width="915" height="317" alt="POST_error" src="https://github.com/user-attachments/assets/b847d5e5-4ba8-4d2d-aeb6-c8725ba8108c" />
 
 
 
